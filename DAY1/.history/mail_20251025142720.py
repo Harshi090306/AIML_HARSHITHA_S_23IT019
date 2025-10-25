@@ -1,0 +1,11 @@
+import pandas as pd
+import numpy as np
+from sklearn.preprocessing import StandardScaler
+from sklearn.cluster import KMeans
+from sklearn.manifold import TSNE
+import matplotlib.pyplot as plt
+
+df = pd.read_csv('Mail_Customers.csv')  # Assume a CSV file with email data
+
+df["Gender"] = df["Gender"].map({"Female": 0, "Male": 1})
+features = 
